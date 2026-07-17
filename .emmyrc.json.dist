@@ -2,12 +2,17 @@
     "$schema": "https://raw.githubusercontent.com/EmmyLuaLs/emmylua-analyzer-rust/refs/heads/main/crates/emmylua_code_analysis/resources/schema.json",
     "workspace": {
         "library": [
-            "w:\\workspaces\\Factorio"
+            {
+                "path": "w:\\workspaces\\Factorio",
+                "ignoreDir": [
+                    "frozen-goodies-lib"
+                ]
+            }
         ],
         "moduleMap": [
             {
                 "pattern": "^(.*)$",
-                "replace": "__###NAME###__.$1"
+                "replace": "__frozen-goodies-lib__.$1"
             }
         ]
     }
