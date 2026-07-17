@@ -1,3 +1,7 @@
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.0
-Date: ????
+Date: 2026-07-17
+  Features:
+    - Create frozen goodies library to create frozen versions of items with freeze/melt recipes.
+    - Add new dynamic icons to vanilla frozen goodies
+    - Cleanup import locations of vanilla frozen goodies.
