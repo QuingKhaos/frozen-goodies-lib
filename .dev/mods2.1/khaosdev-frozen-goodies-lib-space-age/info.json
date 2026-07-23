@@ -11,15 +11,13 @@
     "space-age",
 
     "khaosdev",
-    "BeltsAndMoreAnimationFreeze",
-    "ghost-inserters",
     "remove-animations",
 
     "barrel-stages",
     "barreling-group2",
     "khaosammogroup",
-    "? khaosbioprocessinggroup",
-    "khaoscastinggroup",
+    "+ khaosbioprocessinggroup",
+    "? khaoscastinggroup",
     "khaoscircuitrygroup",
     "khaosmodulesgroup",
     "khaostransportgroup",

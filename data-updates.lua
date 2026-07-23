@@ -3,7 +3,7 @@ local khaoslib_item = require("__khaoslib__.prototypes.item")
 local khaoslib_recipe = require("__khaoslib__.prototypes.recipe")
 
 local frozen_goodies_data = {
-  {type = "tool", name = "agricultural-science-pack", shift = {0, -2}},
+  {type = "item", name = "agricultural-science-pack", shift = {0, -2}},
   {type = "capsule", name = "bioflux"},
   {type = "item", name = "biter-egg", scale = 0.8, default_import_location = "nauvis"},
   {type = "capsule", name = "fish", item = "raw-fish", shift = {0, -2}, default_import_location = "nauvis"},
