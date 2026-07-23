@@ -10,7 +10,7 @@
     "base >= 2.0.77",
     "space-age >= 2.0.77",
 
-    "khaoslib >= 1.17.1",
+    "khaoslib >= 1.17.2",
 
     "frozen-goodies >= 0.0.1"
   ],

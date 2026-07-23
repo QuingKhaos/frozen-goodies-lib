@@ -3,9 +3,10 @@
     "workspace": {
         "library": [
             {
-                "path": "w:\\workspaces\\Factorio",
-                "ignoreDir": [
-                    "frozen-goodies-lib"
+                "path": "{env:FACTORIO_WORKSPACE}",
+                "ignore": [
+                    "frozen-goodies-lib",
+                    "glutenfree"
                 ]
             }
         ],

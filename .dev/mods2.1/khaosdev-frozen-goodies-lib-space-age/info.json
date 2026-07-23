@@ -1,0 +1,31 @@
+{
+  "name": "khaosdev-frozen-goodies-lib-space-age",
+  "title": "// DEV // Frozen Goodies Library // Space Age",
+  "description": "",
+  "author": "QuingKhaos",
+  "homepage": "https://discord.gg/SYmkaDjFCt",
+  "version": "0.0.0",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base",
+    "space-age",
+
+    "khaosdev",
+    "BeltsAndMoreAnimationFreeze",
+    "ghost-inserters",
+    "remove-animations",
+
+    "barrel-stages",
+    "barreling-group2",
+    "khaosammogroup",
+    "? khaosbioprocessinggroup",
+    "khaoscastinggroup",
+    "khaoscircuitrygroup",
+    "khaosmodulesgroup",
+    "khaostransportgroup",
+    "science-tab",
+
+    "frozen-goodies-lib"
+  ],
+  "spoiling_required": true
+}

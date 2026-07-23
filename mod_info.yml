@@ -1,0 +1,12 @@
+mod_info:
+  title: |
+    Frozen Goodies Library
+  summary: |
+    Small library to create Frozen Goodies dynamically.
+  description_file: README.md
+  attach_source_link: true
+  license: default_gnulgplv3
+  category: internal
+  tags:
+    - manufacturing
+    - cheats
