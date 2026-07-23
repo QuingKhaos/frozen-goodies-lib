@@ -65,7 +65,6 @@ function frozen_goodies.create_frozen_goodie(def)
   khaoslib_recipe:load {
     type = "recipe",
     name = "fg-frozen-" .. def.name,
-    category = "advanced-crafting",
     auto_recycle = false,
     enabled = false,
     energy_required = 0.5,
@@ -74,7 +73,8 @@ function frozen_goodies.create_frozen_goodie(def)
     {type = "item", name = "ice", amount = 1}
   } :set_results {
     {type = "item", name = "fg-frozen-" .. def.name, amount = 1}
-  } :commit()
+  } :set_categories {"advanced-crafting"}
+    :commit()
 
   khaoslib_recipe:load {
     type = "recipe",
@@ -90,6 +90,7 @@ function frozen_goodies.create_frozen_goodie(def)
     {type = "item", name = def.name, amount = 1},
     {type = "item", name = "fg-ice-shards", amount_min = 1, amount_max = 3, probability = 0.2}
   } :set_icons(frozen_goodies.build_melt_icons(def.icons, def.scale, def.shift))
+    :set_categories {"advanced-crafting"}
     :commit()
 
   if def.unlock then
