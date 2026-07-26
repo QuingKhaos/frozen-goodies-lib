@@ -79,7 +79,6 @@ function frozen_goodies.create_frozen_goodie(def)
   khaoslib_recipe:load {
     type = "recipe",
     name = "fg-frozen-" .. def.name .. "-melt",
-    category = "advanced-crafting",
     subgroup = "fg-unfrozen",
     auto_recycle = false,
     enabled = false,
